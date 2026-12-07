@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.3.1"
+           xmlns:ai="http://www.crossref.org/AccessIndicators.xsd"
+           xmlns:rel="http://www.crossref.org/relations.xsd"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           version="5.3.1"
+           xsi:schemaLocation="http://www.crossref.org/schema/5.3.1 http://www.crossref.org/schemas/crossref5.3.1.xsd">
+  <head>
+    <doi_batch_id>20261207164258-06c622781ba3663b7aa0dc37d5240313f52cdbf3</doi_batch_id>
+    <timestamp>20261207164258</timestamp>
+    <depositor>
+      <depositor_name>JOSS Admin</depositor_name>
+      <email_address>admin@theoj.org</email_address>
+    </depositor>
+    <registrant>The Open Journal</registrant>
+  </head>
+  <body>
+    <journal>
+      <journal_metadata>
+        <full_title>Journal of Open Source Education</full_title>
+        <abbrev_title>JOSE</abbrev_title>
+        <issn media_type="electronic">2577-3569</issn>
+        <doi_data>
+          <doi>10.21105/jose</doi>
+          <resource>https://jose.theoj.org</resource>
+        </doi_data>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="online">
+          <month>12</month>
+          <year>2026</year>
+        </publication_date>
+        <journal_volume>
+          <volume>9</volume>
+        </journal_volume>
+        <issue>106</issue>
+      </journal_issue>
+      <journal_article publication_type="full_text">
+        <titles>
+          <title>Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression</title>
+        </titles>
+        <contributors>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>Antoine</given_name>
+            <surname>Soetewey</surname>
+            <affiliations>
+              <institution><institution_name>Institute of Statistics, Biostatistics and Actuarial Sciences (ISBA) - Louvain Institute of Data Analysis and Modeling (LIDAM), UCLouvain, B-1348 Louvain-la-Neuve, Belgium</institution_name></institution>
+            </affiliations>
+            <ORCID>https://orcid.org/0000-0001-8159-0804</ORCID>
+          </person_name>
+        </contributors>
+        <publication_date>
+          <month>12</month>
+          <day>07</day>
+          <year>2026</year>
+        </publication_date>
+        <pages>
+          <first_page>372</first_page>
+        </pages>
+        <publisher_item>
+          <identifier id_type="doi">10.21105/jose.00372</identifier>
+        </publisher_item>
+        <ai:program name="AccessIndicators">
+          <ai:license_ref applies_to="vor">http://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+          <ai:license_ref applies_to="am">http://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+          <ai:license_ref applies_to="tdm">http://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+        </ai:program>
+        <rel:program>
+          <rel:related_item>
+            <rel:description>Software archive</rel:description>
+            <rel:inter_work_relation relationship-type="references" identifier-type="doi">10.5281/zenodo.24737587</rel:inter_work_relation>
+          </rel:related_item>
+          <rel:related_item>
+            <rel:description>GitHub review issue</rel:description>
+            <rel:inter_work_relation relationship-type="hasReview" identifier-type="uri">https://github.com/openjournals/jose-reviews/issues/372</rel:inter_work_relation>
+          </rel:related_item>
+        </rel:program>
+        <doi_data>
+          <doi>10.21105/jose.00372</doi>
+          <resource>https://jose.theoj.org/papers/10.21105/jose.00372</resource>
+          <collection property="text-mining">
+            <item>
+              <resource mime_type="application/pdf">https://jose.theoj.org/papers/10.21105/jose.00372.pdf</resource>
+            </item>
+          </collection>
+        </doi_data>
+        <citation_list>
+          <citation key="R">
+            <volume_title>R: A language and environment for statistical computing</volume_title>
+            <author>R Core Team</author>
+            <doi>10.32614/r.manuals</doi>
+            <cYear>2025</cYear>
+            <unstructured_citation>R Core Team. (2025). R: A language and environment for statistical computing. R Foundation for Statistical Computing. https://doi.org/10.32614/r.manuals</unstructured_citation>
+          </citation>
+          <citation key="shiny">
+            <volume_title>shiny: Web application framework for R</volume_title>
+            <author>Chang</author>
+            <doi>10.32614/CRAN.package.shiny</doi>
+            <cYear>2025</cYear>
+            <unstructured_citation>Chang, W., Cheng, J., Allaire, J. J., Sievert, C., Schloerke, B., Aden-Buie, G., Xie, Y., Allen, J., McPherson, J., Dipert, A., &amp; Borges, B. (2025). shiny: Web application framework for R. https://doi.org/10.32614/CRAN.package.shiny</unstructured_citation>
+          </citation>
+          <citation key="ggplot2">
+            <volume_title>ggplot2: Elegant graphics for data analysis</volume_title>
+            <author>Wickham</author>
+            <doi>10.1007/978-0-387-98141-3</doi>
+            <isbn>9780387981413</isbn>
+            <cYear>2009</cYear>
+            <unstructured_citation>Wickham, H. (2009). ggplot2: Elegant graphics for data analysis. Springer New York. https://doi.org/10.1007/978-0-387-98141-3</unstructured_citation>
+          </citation>
+          <citation key="plotly">
+            <volume_title>Interactive web-based data visualization with R, plotly, and shiny</volume_title>
+            <author>Sievert</author>
+            <doi>10.1201/9780429447273</doi>
+            <isbn>9780429447273</isbn>
+            <cYear>2020</cYear>
+            <unstructured_citation>Sievert, C. (2020). Interactive web-based data visualization with R, plotly, and shiny. Chapman and Hall/CRC. https://doi.org/10.1201/9780429447273</unstructured_citation>
+          </citation>
+          <citation key="DT">
+            <volume_title>DT: A wrapper of the JavaScript library ’DataTables’</volume_title>
+            <author>Xie</author>
+            <doi>10.32614/CRAN.package.DT</doi>
+            <cYear>2025</cYear>
+            <unstructured_citation>Xie, Y., Cheng, J., Tan, X., &amp; Aden-Buie, G. (2025). DT: A wrapper of the JavaScript library ’DataTables’. https://doi.org/10.32614/CRAN.package.DT</unstructured_citation>
+          </citation>
+          <citation key="performance">
+            <article_title>performance: An R package for assessment, comparison and testing of statistical models</article_title>
+            <author>Lüdecke</author>
+            <journal_title>Journal of Open Source Software</journal_title>
+            <issue>60</issue>
+            <volume>6</volume>
+            <doi>10.21105/joss.03139</doi>
+            <cYear>2021</cYear>
+            <unstructured_citation>Lüdecke, D., Ben-Shachar, M. S., Patil, I., Waggoner, P., &amp; Makowski, D. (2021). performance: An R package for assessment, comparison and testing of statistical models. Journal of Open Source Software, 6(60), 3139. https://doi.org/10.21105/joss.03139</unstructured_citation>
+          </citation>
+          <citation key="see">
+            <article_title>see: An R package for visualizing statistical models</article_title>
+            <author>Lüdecke</author>
+            <journal_title>Journal of Open Source Software</journal_title>
+            <issue>64</issue>
+            <volume>6</volume>
+            <doi>10.21105/joss.03393</doi>
+            <cYear>2021</cYear>
+            <unstructured_citation>Lüdecke, D., Patil, I., Ben-Shachar, M. S., Wiernik, B. M., Waggoner, P., &amp; Makowski, D. (2021). see: An R package for visualizing statistical models. Journal of Open Source Software, 6(64), 3393. https://doi.org/10.21105/joss.03393</unstructured_citation>
+          </citation>
+          <citation key="rmarkdown2025">
+            <article_title>rmarkdown: Dynamic documents for R</article_title>
+            <author>Allaire</author>
+            <journal_title>CRAN: Contributed Packages</journal_title>
+            <doi>10.32614/cran.package.rmarkdown</doi>
+            <cYear>2014</cYear>
+            <unstructured_citation>Allaire, J. J., Xie, Y., Dervieux, C., McPherson, J., Luraschi, J., Ushey, K., Atkins, A., Wickham, H., Cheng, J., Chang, W., &amp; Iannone, R. (2014). rmarkdown: Dynamic documents for R. In CRAN: Contributed Packages. The R Foundation. https://doi.org/10.32614/cran.package.rmarkdown</unstructured_citation>
+          </citation>
+          <citation key="rmarkdown2018">
+            <volume_title>R Markdown: The definitive guide</volume_title>
+            <author>Xie</author>
+            <doi>10.1201/9781138359444</doi>
+            <isbn>9781138359444</isbn>
+            <cYear>2018</cYear>
+            <unstructured_citation>Xie, Y., Allaire, J. J., &amp; Grolemund, G. (2018). R Markdown: The definitive guide. Chapman and Hall/CRC. https://doi.org/10.1201/9781138359444</unstructured_citation>
+          </citation>
+          <citation key="rmarkdown2020">
+            <volume_title>R Markdown cookbook</volume_title>
+            <author>Xie</author>
+            <doi>10.1201/9781003097471</doi>
+            <isbn>9781003097471</isbn>
+            <cYear>2020</cYear>
+            <unstructured_citation>Xie, Y., Dervieux, C., &amp; Riederer, E. (2020). R Markdown cookbook. Chapman and Hall/CRC. https://doi.org/10.1201/9781003097471</unstructured_citation>
+          </citation>
+          <citation key="shinycssloaders">
+            <volume_title>shinycssloaders: Add loading animations to a ’shiny’ output while it’s recalculating</volume_title>
+            <author>Attali</author>
+            <doi>10.32614/CRAN.package.shinycssloaders</doi>
+            <cYear>2024</cYear>
+            <unstructured_citation>Attali, D., &amp; Sali, A. (2024). shinycssloaders: Add loading animations to a ’shiny’ output while it’s recalculating. https://doi.org/10.32614/CRAN.package.shinycssloaders</unstructured_citation>
+          </citation>
+          <citation key="EnvStats">
+            <volume_title>EnvStats: An R package for environmental statistics</volume_title>
+            <author>Millard</author>
+            <doi>10.1007/978-1-4614-8456-1</doi>
+            <isbn>9781461484561</isbn>
+            <cYear>2013</cYear>
+            <unstructured_citation>Millard, S. P. (2013). EnvStats: An R package for environmental statistics. Springer New York. https://doi.org/10.1007/978-1-4614-8456-1</unstructured_citation>
+          </citation>
+          <citation key="cervone2012mathjax">
+            <article_title>MathJax: A platform for mathematics on the web</article_title>
+            <author>Cervone</author>
+            <journal_title>Notices of the American Mathematical Society</journal_title>
+            <issue>2</issue>
+            <volume>59</volume>
+            <doi>10.1090/noti794</doi>
+            <issn>1088-9477</issn>
+            <cYear>2012</cYear>
+            <unstructured_citation>Cervone, D. (2012). MathJax: A platform for mathematics on the web. Notices of the American Mathematical Society, 59(2), 312–316. https://doi.org/10.1090/noti794</unstructured_citation>
+          </citation>
+          <citation key="potter2016web">
+            <article_title>Web application teaching tools for statistics using R and Shiny</article_title>
+            <author>Doi</author>
+            <journal_title>Technology Innovations in Statistics Education</journal_title>
+            <issue>1</issue>
+            <volume>9</volume>
+            <doi>10.5070/t591027492</doi>
+            <issn>1933-4214</issn>
+            <cYear>2016</cYear>
+            <unstructured_citation>Doi, J., Potter, G., Wong, J., Alcaraz, I., &amp; Chi, P. (2016). Web application teaching tools for statistics using R and Shiny. Technology Innovations in Statistics Education, 9(1). https://doi.org/10.5070/t591027492</unstructured_citation>
+          </citation>
+          <citation key="fox2015applied">
+            <volume_title>Applied regression analysis and generalized linear models</volume_title>
+            <author>Fox</author>
+            <cYear>2015</cYear>
+            <unstructured_citation>Fox, J. (2015). Applied regression analysis and generalized linear models (3rd ed.). SAGE Publications.</unstructured_citation>
+          </citation>
+          <citation key="cunningham2023probability">
+            <article_title>Probability Playground: Exploring probability distributions through interaction</article_title>
+            <author>Cunningham</author>
+            <journal_title>Proc. Joint stat. Meetings (JSM)</journal_title>
+            <doi>10.5281/zenodo.8410950</doi>
+            <cYear>2023</cYear>
+            <unstructured_citation>Cunningham, A. (2023). Probability Playground: Exploring probability distributions through interaction. Proc. Joint Stat. Meetings (JSM), 1–14. https://doi.org/10.5281/zenodo.8410950</unstructured_citation>
+          </citation>
+          <citation key="kunin_seeing_theory">
+            <article_title>Seeing Theory: A visual introduction to probability and statistics</article_title>
+            <author>Kunin</author>
+            <cYear>2016</cYear>
+            <unstructured_citation>Kunin, D., Guo, J., Devlin, T. D., &amp; Xiang, D. (2016). Seeing Theory: A visual introduction to probability and statistics. https://seeing-theory.brown.edu</unstructured_citation>
+          </citation>
+          <citation key="devlin2018seeing">
+            <volume_title>Seeing Theory</volume_title>
+            <author>Devlin</author>
+            <cYear>2018</cYear>
+            <unstructured_citation>Devlin, T. D., Guo, J., Kunin, D., &amp; Xiang, D. (2018). Seeing Theory. Brown University. https://seeing-theory.brown.edu/doc/seeing-theory.pdf</unstructured_citation>
+          </citation>
+          <citation key="lock_statkey">
+            <article_title>StatKey: Online tools for bootstrap intervals and randomization tests</article_title>
+            <author>Lock</author>
+            <cYear>2014</cYear>
+            <unstructured_citation>Lock, R. H., Lock, P. F., Morgan, K. L., Lock, E. F., &amp; Lock, D. F. (2014). StatKey: Online tools for bootstrap intervals and randomization tests. https://www.lock5stat.com/StatKey/</unstructured_citation>
+          </citation>
+          <citation key="lock2025statistics">
+            <volume_title>Statistics: Unlocking the power of data</volume_title>
+            <author>Lock</author>
+            <cYear>2025</cYear>
+            <unstructured_citation>Lock, R. H., Lock, P. F., Morgan, K. L., Lock, E. F., &amp; Lock, D. F. (2025). Statistics: Unlocking the power of data (4th ed.). John Wiley &amp; Sons.</unstructured_citation>
+          </citation>
+          <citation key="chance_rossman_applets">
+            <article_title>Rossman/Chance Applet Collection</article_title>
+            <author>Chance</author>
+            <cYear>2021</cYear>
+            <unstructured_citation>Chance, B., Rossman, A., Garcia, F., &amp; Lima, C. (2021). Rossman/Chance Applet Collection. https://www.rossmanchance.com/applets/</unstructured_citation>
+          </citation>
+          <citation key="soetewey2026associationexplorer">
+            <article_title>AssociationExplorer: A user-friendly Shiny application for exploring associations and visual patterns</article_title>
+            <author>Soetewey</author>
+            <journal_title>SoftwareX</journal_title>
+            <volume>33</volume>
+            <doi>10.1016/j.softx.2025.102483</doi>
+            <cYear>2026</cYear>
+            <unstructured_citation>Soetewey, A., Heuchenne, C., Claes, A., &amp; Descampe, A. (2026). AssociationExplorer: A user-friendly Shiny application for exploring associations and visual patterns. SoftwareX, 33, 102483. https://doi.org/10.1016/j.softx.2025.102483</unstructured_citation>
+          </citation>
+        </citation_list>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>
