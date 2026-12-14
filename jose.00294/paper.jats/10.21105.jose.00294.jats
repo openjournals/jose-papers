@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.2 20190208//EN"
+                  "JATS-publishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.2" article-type="other">
+<front>
+<journal-meta>
+<journal-id></journal-id>
+<journal-title-group>
+<journal-title>Journal of Open Source Education</journal-title>
+<abbrev-journal-title>JOSE</abbrev-journal-title>
+</journal-title-group>
+<issn publication-format="electronic">2577-3569</issn>
+<publisher>
+<publisher-name>Open Journals</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="publisher-id">294</article-id>
+<article-id pub-id-type="doi">10.21105/jose.00294</article-id>
+<title-group>
+<article-title>Productive Controversy: A Classroom Activity to Contrast
+Frequentist and Bayesian Paradigms</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0003-4676-1692</contrib-id>
+<name>
+<surname>del Rosario</surname>
+<given-names>Zachary</given-names>
+</name>
+<xref ref-type="aff" rid="aff-1"/>
+</contrib>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0002-0897-6556</contrib-id>
+<name>
+<surname>Langehennig</surname>
+<given-names>Stefani</given-names>
+</name>
+<xref ref-type="aff" rid="aff-2"/>
+</contrib>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0002-8007-934X</contrib-id>
+<name>
+<surname>Dogucu</surname>
+<given-names>Mine</given-names>
+</name>
+<xref ref-type="aff" rid="aff-3"/>
+</contrib>
+<aff id="aff-1">
+<institution-wrap>
+<institution>Olin College of Engineering</institution>
+</institution-wrap>
+</aff>
+<aff id="aff-2">
+<institution-wrap>
+<institution>University of Denver</institution>
+</institution-wrap>
+</aff>
+<aff id="aff-3">
+<institution-wrap>
+<institution>University of California, Irvine</institution>
+</institution-wrap>
+</aff>
+</contrib-group>
+<pub-date date-type="pub" publication-format="electronic" iso-8601-date="2024-07-11">
+<day>11</day>
+<month>7</month>
+<year>2024</year>
+</pub-date>
+<volume>9</volume>
+<issue>106</issue>
+<fpage>294</fpage>
+<permissions>
+<copyright-statement>Authors of papers retain copyright and release the
+work under a Creative Commons Attribution 4.0 International License (CC
+BY 4.0)</copyright-statement>
+<copyright-year>2026</copyright-year>
+<copyright-holder>The article authors</copyright-holder>
+<license license-type="open-access" xlink:href="https://creativecommons.org/licenses/by/4.0/">
+<license-p>Authors of papers retain copyright and release the work under
+a Creative Commons Attribution 4.0 International License (CC BY
+4.0)</license-p>
+</license>
+</permissions>
+<kwd-group kwd-group-type="author">
+<kwd>statistics education</kwd>
+<kwd>Bayesian statistics</kwd>
+<kwd>assumptions</kwd>
+<kwd>paradigms</kwd>
+<kwd>constructivism</kwd>
+<kwd>5E model</kwd>
+<kwd>R</kwd>
+</kwd-group>
+</article-meta>
+</front>
+<body>
+<sec id="statement-of-need">
+  <title>Statement of Need</title>
+  <p>As a discipline, statistics is quite special. While most
+  quantitative sciences operate under a single <italic>paradigm</italic>
+  (a set of common, unchallenged assumptions)
+  (<xref alt="Kuhn, 1996" rid="ref-kuhn1996" ref-type="bibr">Kuhn,
+  1996</xref>), statistics has two: frequentist and Bayesian. That
+  statisticians operate under two paradigms <italic>that sometimes give
+  different results</italic> is disturbing to some practicing scientists
+  (<xref alt="Efron, 2005" rid="ref-efron2005" ref-type="bibr">Efron,
+  2005</xref>). Many students do not even get a chance to observe this
+  controversy: A recent survey of high-ranking institutions found that
+  only ~30% offer <italic>any</italic> Bayesian statistics course
+  (<xref alt="Dogucu &amp; Hu, 2022" rid="ref-dogucu2022" ref-type="bibr">Dogucu
+  &amp; Hu, 2022</xref>).</p>
+  <p>Far from being an academic distinction, modern students must have a
+  minimal comprehension of the importance of paradigmatic differences.
+  For students to become practicing statisticians, they must develop a
+  skeptical disposition, particularly towards statistical assumptions
+  (<xref alt="Wild &amp; Pfannkuch, 1999" rid="ref-wild1999" ref-type="bibr">Wild
+  &amp; Pfannkuch, 1999</xref>). For students to be productive and
+  active citizens, they must have foundational statistical literacy
+  (<xref alt="Engel, 2017" rid="ref-engel2017" ref-type="bibr">Engel,
+  2017</xref>). A foundational component of statistical literacy is the
+  basic understanding that quantitative results are based on analytic
+  assumptions. Our proposed activity is a constructivist approach to
+  generate a <italic>productive controversy</italic> that highlights
+  this fundamental insight.</p>
+</sec>
+<sec id="our-story">
+  <title>Our Story</title>
+  <p>This activity was developed under the NSF-funded project
+  <italic>Bayes BATS</italic> <xref ref-type="fn" rid="fn1">1</xref>.
+  The third author (Dogucu), as co-PI on this NSF grant, recruited the
+  first and second authors (del Rosario and Langehennig) to participate
+  in a multi-day Bayesian statistics faculty boot camp aimed at
+  developing and disseminating Bayesian statistics educational
+  materials. Through discussions at the workshop, del Rosario and
+  Langehennig came up with the idea to generate a “classroom
+  controversy” to highlight the differences between frequentist and
+  Bayesian statistics. With continued mentorship from Dogucu, the three
+  developed the proposed activity.</p>
+</sec>
+<sec id="learning-module">
+  <title>Learning Module</title>
+  <p>In this section we briefly describe the learning module. Overall,
+  the module is a one-class activity (~100 minutes) that explores the
+  <ext-link ext-link-type="uri" xlink:href="https://screeningtool.geoplatform.gov/en/#3/33.47/-97.5">Climate
+  and Economic Justice Screening Tool</ext-link> (CEJST) dataset using
+  in-class (R) Quarto notebooks, small-group discussions, and full-class
+  discussions. For instructors and learners in less-resourced
+  environments, it is possible to run this activity in a “pure paper”
+  form (see Practical Tips below).</p>
+  <p>In addition to this paper, we have recorded a
+  <ext-link ext-link-type="uri" xlink:href="https://www.youtube.com/watch?v=dwNLcFqQqnE">video
+  overview</ext-link> of the activity and written a
+  <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/run-of-show.md">run-of-show</ext-link>
+  document</p>
+  <sec id="instructional-design">
+    <title>Instructional Design</title>
+    <p>The activity is designed using the 5E Instructional Model,
+    consisting of <italic>engage</italic>, <italic>explore</italic>,
+    <italic>explain</italic>, <italic>elaborate</italic>, and
+    <italic>evaluate</italic>
+    (<xref alt="Duran &amp; Duran, 2004" rid="ref-duran2004" ref-type="bibr">Duran
+    &amp; Duran, 2004</xref>). The 5E model follows a constructivist
+    theory of learning
+    (<xref alt="Saunders &amp; Wong, 2020" rid="ref-saunders2020" ref-type="bibr">Saunders
+    &amp; Wong, 2020</xref>), in part by spending minimal time in
+    passive lecture (for us, the <italic>explain</italic> phase) and a
+    majority of instructional time with students actively engaged in
+    learning activities (for us, the <italic>explore</italic> and
+    <italic>elaborate</italic> phases).</p>
+    <p>The activity actually runs through <italic>two</italic> 5E
+    “loops”: The first 5E loop has students use a statistical analysis
+    on the CEJST dataset to answer a question. The activity has been
+    designed to have different groups come to <italic>opposite</italic>
+    conclusions, motivating the second (faster) 5E loop where students
+    investigate how they came to different conclusions.</p>
+    <p>The activity comes in both frequentist and Bayesian form, which
+    <italic>crucially</italic> is not made apparent to students at the
+    beginning of the activity. This is intended to give students a sense
+    of ownership over their results (first 5E loop), motivating them to
+    dig deeper when they discover that other groups came to opposite
+    conclusions (second 5E loop).</p>
+  </sec>
+  <sec id="learning-objectives">
+    <title>Learning Objectives</title>
+    <p>The activity learning goals are stated directly for students in
+    the
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/01-introduction-main.qmd">01-introduction</ext-link>
+    activity file. However, the <italic>overall</italic> goal of this
+    activity—hidden at first from students—is to illustrate how
+    different assumptions strongly impact analysis results.</p>
+  </sec>
+  <sec id="contents">
+    <title>Contents</title>
+    <p>The activity is divided into several Quarto notebooks, written in
+    the R programming language:</p>
+    <p>(First 5E Loop) -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/00-context-main.qmd">00-context</ext-link>:
+    Introduces the CEJST dataset -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/01-introduction-main.qmd">01-introduction</ext-link>:
+    Introduces the ideas of statistical paradigms, inference, and
+    answering research questions with statistics -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/02-one-pager-main.qmd">02-one-pager</ext-link>:
+    A short reference guide to differences between frequentist and
+    Bayesian approaches - The 03 file is the bulk of the activity. It
+    comes in two version: -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/03a-activity-freq-main.qmd">03a-activity-freq</ext-link>:
+    Frequentist version -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/03b-activity-bayes-main.qmd">03b-activity-bayes</ext-link>:
+    Bayesian version (Second 5E Loop) -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/04-conclusion-main.qmd">04-conclusion</ext-link>:
+    The moment the “productive controversy” is revealed and discussed -
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/05-survey.docx">05-survey</ext-link>:
+    An optional survey to measure student learning</p>
+  </sec>
+  <sec id="practical-tips">
+    <title>Practical Tips</title>
+    <list list-type="bullet">
+      <list-item>
+        <p>The activity is intended to be run in a single class session
+        (~100 minutes) with students in groups of ~4.</p>
+        <list list-type="bullet">
+          <list-item>
+            <p>Since the activity <italic>strongly relies</italic> on
+            there being two versions (frequentist and Bayesian) of the
+            activity “in play”, it is wise to pre-assign students to
+            groups and distribute the two versions to roughly half the
+            class (either via your LMS, or with paper handouts).</p>
+          </list-item>
+        </list>
+      </list-item>
+      <list-item>
+        <p>The Quarto notebooks are quite detailed, which should allow
+        the instructor to focus on classroom observation and management.
+        Make sure to review all notebooks before running the activity to
+        “get a sense” of the activity.</p>
+      </list-item>
+      <list-item>
+        <p>The repository includes a <monospace>Makefile</monospace>
+        that automates the “assembly” of the learning materials:</p>
+        <list list-type="bullet">
+          <list-item>
+            <p>Code approach: Run <monospace>make code</monospace> from
+            the root directory to assemble all of the notebooks in the
+            <monospace>freq/</monospace> and
+            <monospace>bayes/</monospace> folders.</p>
+          </list-item>
+          <list-item>
+            <p>“Pure paper” approach: Run
+            <monospace>make pdfs</monospace> from the root directory to
+            create print-ready PDFs for the <monospace>freq/</monospace>
+            and <monospace>bayes/</monospace> versions. Note that this
+            requires the
+            <ext-link ext-link-type="uri" xlink:href="https://quarto.org/docs/get-started/">Quarto
+            CLI tool</ext-link>.</p>
+            <list list-type="bullet">
+              <list-item>
+                <p>For the <monospace>bayes/</monospace> version of the
+                activity, this will also produce “posterior pamphlets”
+                {<monospace>99-postMA.pdf</monospace>,
+                <monospace>99-postMN.pdf</monospace>,
+                <monospace>99-postNH.pdf</monospace>} to enable students
+                in the “pure paper” approach to see the result of their
+                choice of prior.</p>
+              </list-item>
+            </list>
+          </list-item>
+        </list>
+      </list-item>
+    </list>
+    <p>For computational reproducibility, session info from a successful
+    build of the activity materials is provided in
+    <ext-link ext-link-type="uri" xlink:href="https://raw.githubusercontent.com/bayes-bats/tier2-freq-bayes/main/session-info">this
+    file</ext-link>.</p>
+  </sec>
+  <sec id="our-experiences">
+    <title>Our Experiences</title>
+    <p><bold>del Rosario</bold>: I ran this with the “pure paper”
+    approach in a colleague’s Data Science class at Olin College of
+    Engineering. In this approach, I printed two copies of the activity
+    packet for each 4-person group: This required pairs to work together
+    to make sense of the activity. I also printed several copies of each
+    “posterior pamphlet” to enable each group in the Bayesian arm of the
+    activity to make their choice of prior.</p>
+    <p>Going into the activity, I prepared a short (~5 minute) lecture
+    on the CEJST dataset, including a sketch of the EDA graph from the
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/00-context-main.qmd">00-context</ext-link>
+    notebook. My aim with this lecture was to use provocative questions
+    to help students draw connections between the data and the context
+    (“What does energy burden have to do with sustainability?”), basic
+    comprehension of the statistical questions (“What does a positive
+    association between energy burden and percent Black mean?”), and the
+    heart of statistical inference (“Should we blindly trust this
+    curve?”).</p>
+    <p>I used the following timings to facilitate the activity, calling
+    out instructions such as “You should be finishing up 01 Introduction
+    and moving on to the 02 Activity.”</p>
+    <table-wrap>
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Phase</th>
+            <th>Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td></td>
+            <td>Lecture</td>
+            <td>5 min</td>
+          </tr>
+          <tr>
+            <td>00</td>
+            <td>Context</td>
+            <td>5 min</td>
+          </tr>
+          <tr>
+            <td>01</td>
+            <td>Introduction</td>
+            <td>10 min</td>
+          </tr>
+          <tr>
+            <td>02</td>
+            <td>CEJST Activity</td>
+            <td>40 min</td>
+          </tr>
+          <tr>
+            <td>03</td>
+            <td>Simplified 1-pager</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>04</td>
+            <td>Conclusion: Facilitated discussion</td>
+            <td>10 min</td>
+          </tr>
+          <tr>
+            <td></td>
+            <td>Conclusion: Small group discussions</td>
+            <td>15 min</td>
+          </tr>
+        </tbody>
+      </table>
+    </table-wrap>
+    <p>The “key points” that I added (beyond the activity notebooks)
+    were the introductory lecture and facilitated discussion. Using my
+    observations during the CEJST activity, I was able to find groups
+    that had opposite conclusions. I asked for their permission to call
+    on them during the facilitated discussion, which allowed me to
+    unambiguously highlight the “productive controversy”. I found this
+    to be a highly effective way to get students engaged: Students
+    talked animatedly in the small group discussion about their
+    different approaches.</p>
+    <p>I noticed that the groups in the Bayesian arm tended to progress
+    a fair bit slower; this is likely because the Bayesian analysis
+    involved distributions, while the frequentist analysis presented
+    confidence intervals and point estimates (simpler mathematical
+    objects). As a facilitator, I had to invent additional tasks for the
+    frequentist groups.</p>
+    <p><bold>Langehennig</bold>: Similar to del Rosario, I ran the
+    activity using the pure paper approach at the University of Denver
+    in an introductory undergraduate business school statistics class. I
+    used the order and timings outlined above during a normally
+    scheduled lecture. The students were separated into two groups using
+    a random number generator, resulting in four 3-person Frequentist
+    groups and four 3-person Bayesian groups. The students were given
+    their respective packets and worked together on the activity, with
+    Frequentists on one side of the room and Bayesians on the other
+    side. The Bayesians had the additional printed artifact with the
+    various posteriors for their activity that they needed to come
+    collect once they arrived at the “02 Activity” phase.</p>
+    <p>To start the activity, we had a class-wide discussion on the
+    dataset being used by pulling from the
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/00-context-main.qmd">00-context</ext-link>
+    and
+    <ext-link ext-link-type="uri" xlink:href="https://github.com/bayes-bats/tier2-freq-bayes/blob/main/development/01-introduction-main.qmd">01-introduction</ext-link>
+    documents. This not only introduced the real-world context in which
+    we would be working, but also got the students to think more
+    critically about the connection between choosing and using
+    statistical methods to answer practical questions. I gave them the
+    opportunity to ask questions about both documents before turning to
+    the applied activity.</p>
+    <p>Once this initial class-wide discussion was complete, the
+    students turned to the CEJST activity and worked together while I
+    circulated the room, answering any lingering clarifying or topical
+    questions related to the activity. On the Bayesian side, groups
+    debated the differences in outcomes for the analysis conditional on
+    the posterior pamphlet they chose. The groups noticed that other
+    groups were coming to different conclusions around them, so I
+    encouraged them to think about why that was the case. As del Rosario
+    experienced, students on the Bayesian side took longer to complete
+    the activity relative to their Frequentist peers. Since the
+    Frequentists finished sooner, I had them collect their conclusions,
+    write them down, and distill three primary takeaways from their
+    analysis to share with the class during concluding facilitated
+    discussion.</p>
+    <p>During both the facilitated and small-group discussions, the
+    students not only had spirited debates about whether there is a
+    “right” or “correct” statistical technique to use for the problem,
+    but also had a number of questions for me about the best way to
+    justify their choices when using statistical inference.</p>
+  </sec>
+</sec>
+<sec id="acknowledgments">
+  <title>Acknowledgments</title>
+  <p>This material is based upon work supported by the National Science
+  Foundation under Grant No.s #2215879, #2215920, and #2215709.</p>
+</sec>
+</body>
+<back>
+<ref-list>
+  <title></title>
+  <ref id="ref-efron2005">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Efron</surname><given-names>Bradley</given-names></name>
+      </person-group>
+      <article-title>Bayesians, Frequentists, and Scientists</article-title>
+      <source>Journal of the American Statistical Association</source>
+      <year iso-8601-date="2005-03">2005</year><month>03</month>
+      <date-in-citation content-type="access-date"><year iso-8601-date="2024-07-11">2024</year><month>07</month><day>11</day></date-in-citation>
+      <volume>100</volume>
+      <issue>469</issue>
+      <issn>0162-1459</issn>
+      <uri>http://www.tandfonline.com/doi/abs/10.1198/016214505000000033</uri>
+      <pub-id pub-id-type="doi">10.1198/016214505000000033</pub-id>
+      <fpage>1</fpage>
+      <lpage>5</lpage>
+    </element-citation>
+  </ref>
+  <ref id="ref-kuhn1996">
+    <element-citation publication-type="book">
+      <person-group person-group-type="author">
+        <name><surname>Kuhn</surname><given-names>Thomas S.</given-names></name>
+      </person-group>
+      <source>The structure of scientific revolutions</source>
+      <publisher-name>University of Chicago Press</publisher-name>
+      <publisher-loc>Chicago, IL</publisher-loc>
+      <year iso-8601-date="1996">1996</year>
+      <edition>3rd ed</edition>
+      <isbn>978-0-226-45808-3</isbn>
+      <pub-id pub-id-type="doi">10.7208/chicago/9780226458106.001.0001</pub-id>
+    </element-citation>
+  </ref>
+  <ref id="ref-dogucu2022">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Dogucu</surname><given-names>Mine</given-names></name>
+        <name><surname>Hu</surname><given-names>Jingchen</given-names></name>
+      </person-group>
+      <article-title>The Current State of Undergraduate Bayesian Education and Recommendations for the Future</article-title>
+      <source>The American Statistician</source>
+      <year iso-8601-date="2022-10">2022</year><month>10</month>
+      <date-in-citation content-type="access-date"><year iso-8601-date="2024-07-11">2024</year><month>07</month><day>11</day></date-in-citation>
+      <volume>76</volume>
+      <issue>4</issue>
+      <issn>0003-1305</issn>
+      <uri>https://www.tandfonline.com/doi/full/10.1080/00031305.2022.2089232</uri>
+      <pub-id pub-id-type="doi">10.1080/00031305.2022.2089232</pub-id>
+      <fpage>405</fpage>
+      <lpage>413</lpage>
+    </element-citation>
+  </ref>
+  <ref id="ref-wild1999">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Wild</surname><given-names>C. J.</given-names></name>
+        <name><surname>Pfannkuch</surname><given-names>M.</given-names></name>
+      </person-group>
+      <article-title>Statistical Thinking in Empirical Enquiry</article-title>
+      <source>International Statistical Review</source>
+      <year iso-8601-date="1999-12">1999</year><month>12</month>
+      <date-in-citation content-type="access-date"><year iso-8601-date="2021-05-31">2021</year><month>05</month><day>31</day></date-in-citation>
+      <volume>67</volume>
+      <issue>3</issue>
+      <issn>0306-7734</issn>
+      <uri>http://doi.wiley.com/10.1111/j.1751-5823.1999.tb00442.x</uri>
+      <pub-id pub-id-type="doi">10.1111/j.1751-5823.1999.tb00442.x</pub-id>
+      <fpage>223</fpage>
+      <lpage>248</lpage>
+    </element-citation>
+  </ref>
+  <ref id="ref-engel2017">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Engel</surname><given-names>Joachim</given-names></name>
+      </person-group>
+      <article-title>Statistical literacy for active citizenship: A call for data science education</article-title>
+      <source>STATISTICS EDUCATION RESEARCH JOURNAL</source>
+      <year iso-8601-date="2017">2017</year>
+      <volume>16</volume>
+      <issue>1</issue>
+      <pub-id pub-id-type="doi">10.52041/serj.v16i1.213</pub-id>
+      <fpage>44</fpage>
+      <lpage>49</lpage>
+    </element-citation>
+  </ref>
+  <ref id="ref-duran2004">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Duran</surname><given-names>Lena Ballone</given-names></name>
+        <name><surname>Duran</surname><given-names>Emilio</given-names></name>
+      </person-group>
+      <article-title>The 5E Instructional Model: A Learning Cycle Approach for Inquiry-Based Science Teaching</article-title>
+      <year iso-8601-date="2004">2004</year>
+      <pub-id pub-id-type="doi"></pub-id>
+    </element-citation>
+  </ref>
+  <ref id="ref-saunders2020">
+    <element-citation publication-type="book">
+      <person-group person-group-type="author">
+        <name><surname>Saunders</surname><given-names>Laura</given-names></name>
+        <name><surname>Wong</surname><given-names>Melissa A.</given-names></name>
+      </person-group>
+      <source>Instruction in Libraries and Information Centers</source>
+      <publisher-name>Windsor &amp; Downs Press</publisher-name>
+      <year iso-8601-date="2020-08">2020</year><month>08</month>
+      <date-in-citation content-type="access-date"><year iso-8601-date="2023-07-13">2023</year><month>07</month><day>13</day></date-in-citation>
+      <isbn>978-1-946011-09-1</isbn>
+      <uri>https://iopn.library.illinois.edu/books/windsor-downs/catalog/book/12</uri>
+      <pub-id pub-id-type="doi">10.21900/wd.12</pub-id>
+    </element-citation>
+  </ref>
+</ref-list>
+<fn-group>
+  <fn id="fn1">
+    <label>1</label><p>NSF Improving Undergraduate STEM Education
+    (IUSE): Education and Human Resources (EHR), Grant No.s #2215879,
+    #2215920, and #2215709</p>
+  </fn>
+</fn-group>
+</back>
+</article>
