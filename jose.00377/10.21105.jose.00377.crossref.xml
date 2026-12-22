@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch xmlns="http://www.crossref.org/schema/5.3.1"
+           xmlns:ai="http://www.crossref.org/AccessIndicators.xsd"
+           xmlns:rel="http://www.crossref.org/relations.xsd"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           version="5.3.1"
+           xsi:schemaLocation="http://www.crossref.org/schema/5.3.1 http://www.crossref.org/schemas/crossref5.3.1.xsd">
+  <head>
+    <doi_batch_id>20261222181551-e94a657755093effcb2abe50f7c7efa067c053a1</doi_batch_id>
+    <timestamp>20261222181551</timestamp>
+    <depositor>
+      <depositor_name>JOSS Admin</depositor_name>
+      <email_address>admin@theoj.org</email_address>
+    </depositor>
+    <registrant>The Open Journal</registrant>
+  </head>
+  <body>
+    <journal>
+      <journal_metadata>
+        <full_title>Journal of Open Source Education</full_title>
+        <abbrev_title>JOSE</abbrev_title>
+        <issn media_type="electronic">2577-3569</issn>
+        <doi_data>
+          <doi>10.21105/jose</doi>
+          <resource>https://jose.theoj.org</resource>
+        </doi_data>
+      </journal_metadata>
+      <journal_issue>
+        <publication_date media_type="online">
+          <month>12</month>
+          <year>2026</year>
+        </publication_date>
+        <journal_volume>
+          <volume>9</volume>
+        </journal_volume>
+        <issue>106</issue>
+      </journal_issue>
+      <journal_article publication_type="full_text">
+        <titles>
+          <title>R for marine ecologists: wrangling Earth System Model outputs</title>
+        </titles>
+        <contributors>
+          <person_name sequence="first" contributor_role="author">
+            <given_name>Jessica A.</given_name>
+            <surname>Bolin</surname>
+            <affiliations>
+              <institution><institution_name>Coastal and Marine Sciences Institute, University of California, Davis</institution_name></institution>
+              <institution><institution_name>Department of Wildlife, Fish, and Conservation Biology, University of California, Davis</institution_name></institution>
+            </affiliations>
+            <ORCID>https://orcid.org/0000-0002-9868-7511</ORCID>
+          </person_name>
+          <person_name sequence="additional"
+                       contributor_role="author">
+            <given_name>Mercedes Pozo</given_name>
+            <surname>Buil</surname>
+            <affiliations>
+              <institution><institution_name>Institute of Marine Sciences, University of California, Santa Cruz</institution_name></institution>
+            </affiliations>
+            <ORCID>https://orcid.org/0000-0003-3638-271X</ORCID>
+          </person_name>
+          <person_name sequence="additional"
+                       contributor_role="author">
+            <given_name>Nerea</given_name>
+            <surname>Lezama-Ochoa</surname>
+            <affiliations>
+              <institution><institution_name>Institute of Marine Sciences, University of California, Santa Cruz</institution_name></institution>
+            </affiliations>
+            <ORCID>https://orcid.org/0000-0003-3106-1669</ORCID>
+          </person_name>
+          <person_name sequence="additional"
+                       contributor_role="author">
+            <given_name>Mikaela M.</given_name>
+            <surname>Provost</surname>
+            <affiliations>
+              <institution><institution_name>Coastal and Marine Sciences Institute, University of California, Davis</institution_name></institution>
+              <institution><institution_name>Department of Wildlife, Fish, and Conservation Biology, University of California, Davis</institution_name></institution>
+            </affiliations>
+            <ORCID>https://orcid.org/0000-0001-8301-515X</ORCID>
+          </person_name>
+        </contributors>
+        <publication_date>
+          <month>12</month>
+          <day>22</day>
+          <year>2026</year>
+        </publication_date>
+        <pages>
+          <first_page>377</first_page>
+        </pages>
+        <publisher_item>
+          <identifier id_type="doi">10.21105/jose.00377</identifier>
+        </publisher_item>
+        <ai:program name="AccessIndicators">
+          <ai:license_ref applies_to="vor">http://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+          <ai:license_ref applies_to="am">http://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+          <ai:license_ref applies_to="tdm">http://creativecommons.org/licenses/by/4.0/</ai:license_ref>
+        </ai:program>
+        <rel:program>
+          <rel:related_item>
+            <rel:description>Software archive</rel:description>
+            <rel:inter_work_relation relationship-type="references" identifier-type="doi">10.5281/zenodo.21249373</rel:inter_work_relation>
+          </rel:related_item>
+          <rel:related_item>
+            <rel:description>GitHub review issue</rel:description>
+            <rel:inter_work_relation relationship-type="hasReview" identifier-type="uri">https://github.com/openjournals/jose-reviews/issues/377</rel:inter_work_relation>
+          </rel:related_item>
+        </rel:program>
+        <doi_data>
+          <doi>10.21105/jose.00377</doi>
+          <resource>https://jose.theoj.org/papers/10.21105/jose.00377</resource>
+          <collection property="text-mining">
+            <item>
+              <resource mime_type="application/pdf">https://jose.theoj.org/papers/10.21105/jose.00377.pdf</resource>
+            </item>
+          </collection>
+        </doi_data>
+        <citation_list>
+          <citation key="Asch:2016">
+            <article_title>Demystifying Models: Answers to Ten Common Questions That Ecologists Have About Earth System Models</article_title>
+            <author>Asch</author>
+            <journal_title>Limnology and Oceanography Bulletin</journal_title>
+            <volume>25</volume>
+            <doi>10.1002/lob.10113</doi>
+            <cYear>2016</cYear>
+            <unstructured_citation>Asch, R., Pilcher, D., Rivero-Calle, S., &amp; Holding, J. (2016). Demystifying Models: Answers to Ten Common Questions That Ecologists Have About Earth System Models. Limnology and Oceanography Bulletin, 25. https://doi.org/10.1002/lob.10113</unstructured_citation>
+          </citation>
+          <citation key="Irving:2019">
+            <article_title>Python for Atmosphere and Ocean Scientists</article_title>
+            <author>Irving</author>
+            <journal_title>Journal of Open Source Education</journal_title>
+            <doi>10.21105/jose.00037</doi>
+            <cYear>2019</cYear>
+            <unstructured_citation>Irving, D. (2019). Python for Atmosphere and Ocean Scientists. Journal of Open Source Education. https://doi.org/10.21105/jose.00037</unstructured_citation>
+          </citation>
+          <citation key="Lai:2019">
+            <article_title>Evaluating the popularity of R in ecology</article_title>
+            <author>Lai</author>
+            <journal_title>Ecosphere</journal_title>
+            <volume>10</volume>
+            <doi>10.1002/ecs2.2567</doi>
+            <cYear>2019</cYear>
+            <unstructured_citation>Lai, J., Lortie, C., Muenchen, R., Yang, J., &amp; Ma, K. (2019). Evaluating the popularity of R in ecology. Ecosphere, 10. https://doi.org/10.1002/ecs2.2567</unstructured_citation>
+          </citation>
+          <citation key="Schoeman:2023">
+            <article_title>Demystifying Global Climate Models for Use in the Life Sciences</article_title>
+            <author>Schoeman</author>
+            <journal_title>Trends in Ecology and Evolution</journal_title>
+            <volume>38</volume>
+            <doi>10.1016/j.tree.2023.04.005</doi>
+            <cYear>2023</cYear>
+            <unstructured_citation>Schoeman, D., Gupta, A., Harrison, C., Everett, J., Brito-Morales, I., Hannah, L., Bopp, L., Roehrdanz, P., &amp; Richardson, A. (2023). Demystifying Global Climate Models for Use in the Life Sciences. Trends in Ecology and Evolution, 38. https://doi.org/10.1016/j.tree.2023.04.005</unstructured_citation>
+          </citation>
+        </citation_list>
+      </journal_article>
+    </journal>
+  </body>
+</doi_batch>
