@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.2 20190208//EN"
+                  "JATS-publishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.2" article-type="other">
+<front>
+<journal-meta>
+<journal-id></journal-id>
+<journal-title-group>
+<journal-title>Journal of Open Source Education</journal-title>
+<abbrev-journal-title>JOSE</abbrev-journal-title>
+</journal-title-group>
+<issn publication-format="electronic">2577-3569</issn>
+<publisher>
+<publisher-name>Open Journals</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="publisher-id">377</article-id>
+<article-id pub-id-type="doi">10.21105/jose.00377</article-id>
+<title-group>
+<article-title>R for marine ecologists: wrangling Earth System Model
+outputs</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0002-9868-7511</contrib-id>
+<name>
+<surname>Bolin</surname>
+<given-names>Jessica A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff-1"/>
+<xref ref-type="aff" rid="aff-2"/>
+</contrib>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0003-3638-271X</contrib-id>
+<name>
+<surname>Buil</surname>
+<given-names>Mercedes Pozo</given-names>
+</name>
+<xref ref-type="aff" rid="aff-3"/>
+</contrib>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0003-3106-1669</contrib-id>
+<name>
+<surname>Lezama-Ochoa</surname>
+<given-names>Nerea</given-names>
+</name>
+<xref ref-type="aff" rid="aff-3"/>
+</contrib>
+<contrib contrib-type="author">
+<contrib-id contrib-id-type="orcid">https://orcid.org/0000-0001-8301-515X</contrib-id>
+<name>
+<surname>Provost</surname>
+<given-names>Mikaela M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff-1"/>
+<xref ref-type="aff" rid="aff-2"/>
+</contrib>
+<aff id="aff-1">
+<institution-wrap>
+<institution>Coastal and Marine Sciences Institute, University of
+California, Davis</institution>
+</institution-wrap>
+</aff>
+<aff id="aff-2">
+<institution-wrap>
+<institution>Department of Wildlife, Fish, and Conservation Biology,
+University of California, Davis</institution>
+</institution-wrap>
+</aff>
+<aff id="aff-3">
+<institution-wrap>
+<institution>Institute of Marine Sciences, University of California,
+Santa Cruz</institution>
+</institution-wrap>
+</aff>
+</contrib-group>
+<pub-date date-type="pub" publication-format="electronic" iso-8601-date="2025-08-04">
+<day>4</day>
+<month>8</month>
+<year>2025</year>
+</pub-date>
+<volume>9</volume>
+<issue>106</issue>
+<fpage>377</fpage>
+<permissions>
+<copyright-statement>Authors of papers retain copyright and release the
+work under a Creative Commons Attribution 4.0 International License (CC
+BY 4.0)</copyright-statement>
+<copyright-year>2026</copyright-year>
+<copyright-holder>The article authors</copyright-holder>
+<license license-type="open-access" xlink:href="https://creativecommons.org/licenses/by/4.0/">
+<license-p>Authors of papers retain copyright and release the work under
+a Creative Commons Attribution 4.0 International License (CC BY
+4.0)</license-p>
+</license>
+</permissions>
+<kwd-group kwd-group-type="author">
+<kwd>R</kwd>
+<kwd>earth system models</kwd>
+<kwd>climate modeling</kwd>
+<kwd>marine ecology</kwd>
+<kwd>CMIP6</kwd>
+</kwd-group>
+</article-meta>
+</front>
+<body>
+<sec id="summary">
+  <title>Summary</title>
+  <p>This one-day, hands-on workshop introduces marine ecologists to the
+  use and application of Earth System Model (ESM) outputs using
+  <monospace>R</monospace>–a free, open-source programming language
+  widely used in marine ecology. Designed for participants with basic or
+  no prior experience in climate modeling, our workshop:
+  <ext-link ext-link-type="uri" xlink:href="https://jessicabolin.quarto.pub/esmrworkshop_notes/">R
+  for marine ecologists: wrangling Earth System Model outputs</ext-link>
+  provides a comprehensive foundation in accessing, processing, and
+  applying ESM outputs for marine ecology applications, by combining
+  theoretical instruction with practical, live-coded sessions.
+  Participants learn to download, regrid, statistically downscale,
+  bias-correct, and visualize sea-surface temperature projections from
+  two Coupled Model Intercomparison Project 6 (CMIP6) models across two
+  climate scenarios. All course materials—including a fully documented
+  Quarto website, annotated <monospace>R</monospace> scripts, datasets,
+  and a public GitHub repository—are openly available and reusable for
+  both workshop and individual use. Our ultimate goal is to make ESMs
+  more accessible to marine ecologists, and empower the community to
+  incorporate climate projections into their own ecological
+  analyses.</p>
+</sec>
+<sec id="statement-of-need">
+  <title>Statement of Need</title>
+  <p>As the impacts of climate change on marine ecosystems intensify,
+  there is a growing demand within the marine science community for
+  tools that can integrate climate projections into ecological research.
+  This workshop is designed for marine ecologists with basic or no prior
+  experience in climate modeling who want to incorporate Earth System
+  Model outputs into their own ecological research using R, and no prior
+  experience with climate modeling, Earth System Models, or Bash/shell
+  scripting is assumed. Earth System Models (ESMs), particularly those
+  from the CMIP6 archive, provide essential insights into simulating
+  future climate conditions. The physical oceanography and climate
+  modeling communities have developed robust coding infrastructure and
+  workflows for working with ESMs and gridded ocean data (e.g.,
+  typically using MATLAB, Python, and Climate Data Operators (CDO))
+  (<xref alt="Irving, 2019" rid="ref-IrvingU003A2019" ref-type="bibr">Irving,
+  2019</xref>). However, these coding platforms are not commonly used
+  within the marine ecology community, where R remains the dominant
+  programming language
+  (<xref alt="Lai et al., 2019" rid="ref-LaiU003A2019" ref-type="bibr">Lai
+  et al., 2019</xref>), resulting in a critical skills gap
+  (<xref alt="Asch et al., 2016" rid="ref-AschU003A2016" ref-type="bibr">Asch
+  et al., 2016</xref>). ESM data, while highly relevant, often remain
+  inaccessible to many marine ecologists due to the technical challenges
+  involved in accessing and difficulty of processing model outputs.</p>
+  <p>Our workshop is designed to directly address this gap. Our goal is
+  to make ESM data more accessible to marine ecologists by providing the
+  technical expertise needed to work with these complex datasets in R.
+  As such, this workshop is designed around Step 8, “Pre-process the
+  data”, of the proposed workflow for working with ESM outputs described
+  in Schoeman et al.
+  (<xref alt="2023" rid="ref-SchoemanU003A2023" ref-type="bibr">2023</xref>).
+  The format combines guided theoretical instruction with hands-on,
+  live-coded tutorials that walk participants through downloading, and
+  statistically downscaling (i.e., increasing the spatial and/or
+  temporal resolution of modelled data), bias-correcting (i.e.,
+  adjusting model outputs to reduce systematic differences from observed
+  conditions) sea-surface temperature projections from two ESMs within
+  CMIP6, across two climate scenarios. These preprocessing steps are
+  crucial to ensure that model outputs are not only scientifically
+  rigorous, but also ecologically interpretable and appropriate for
+  decision-making at local to regional scales. Our workshop aims to
+  reduce technical barriers and foster capacity-building within the
+  marine ecology community by providing practical and reproducible tools
+  and methods for working with ESM output using R.</p>
+</sec>
+<sec id="learning-objectives">
+  <title>Learning objectives</title>
+  <p>The learning objectives span seven modules, each targeting a key
+  concept:</p>
+  <list list-type="order">
+    <list-item>
+      <p>Introduction to ESMs (theory)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Describe what Earth System Models (ESMs) are, how they
+          work, and their role in marine ecological research.</p>
+        </list-item>
+        <list-item>
+          <p>Explain the CMIP6 framework, climate scenarios, and
+          considerations for selecting appropriate climate models.</p>
+        </list-item>
+      </list>
+    </list-item>
+    <list-item>
+      <p>Downloading ESM output (theory and live coding)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Access and download CMIP6 model output from the Earth
+          System Grid Federation (ESGF).</p>
+        </list-item>
+        <list-item>
+          <p>Use shell scripts and R to efficiently download and manage
+          large climate datasets.</p>
+        </list-item>
+      </list>
+    </list-item>
+    <list-item>
+      <p>Regridding and statistically downscaling (live coding)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Explain why regridding and statistical downscaling are
+          required for ESMs.</p>
+        </list-item>
+        <list-item>
+          <p>Apply regridding and statistical downscaling methods to ESM
+          outputs in R.</p>
+        </list-item>
+      </list>
+    </list-item>
+    <list-item>
+      <p>Observations (theory and live coding)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Identify suitable observational datasets (e.g., OISST) for
+          bias correction.</p>
+        </list-item>
+        <list-item>
+          <p>Regrid and prepare observational datasets for comparison
+          with ESM outputs.</p>
+        </list-item>
+      </list>
+    </list-item>
+    <list-item>
+      <p>Bias correction (theory and live coding)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Explain the purpose of bias correction and the delta
+          method.</p>
+        </list-item>
+        <list-item>
+          <p>Apply the delta method to generate bias-corrected climate
+          projections in R.</p>
+        </list-item>
+      </list>
+    </list-item>
+    <list-item>
+      <p>Evaluating ESM accuracy (live coding)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Evaluate ESM performance during the observational period
+          using quantitative metrics and visualizations (e.g., Taylor
+          diagrams).</p>
+        </list-item>
+        <list-item>
+          <p>Interpret model performance to inform model selection for
+          ecological applications.</p>
+        </list-item>
+      </list>
+    </list-item>
+    <list-item>
+      <p>Making projections (live coding)</p>
+      <list list-type="bullet">
+        <list-item>
+          <p>Generate future sea-surface temperature projections from
+          the two CMIP6 models and two climate scenarios.</p>
+        </list-item>
+        <list-item>
+          <p>Visualize projected changes through time series plots and
+          spatial maps.</p>
+        </list-item>
+      </list>
+    </list-item>
+  </list>
+</sec>
+<sec id="experience-of-use-in-teaching-and-learning-situations">
+  <title>Experience of use in teaching and learning situations</title>
+  <p>The initial pilot of the workshop was delivered both in-person and
+  virtually at Bodega Marine Laboratory, California, to a diverse
+  audience including undergraduates, graduate students, postdocs, and
+  researchers. A team of four instructors facilitated teaching, answered
+  questions, and supported technical troubleshooting. Our design
+  leverages worked examples and live coding to facilitate active
+  learning, reduce cognitive load, and mirror real-world workflows.
+  Learners alternate between conceptual grounding and applied exercises,
+  enhancing retention and transfer.</p>
+  <p>Since the pilot, we have delivered the workshop to other university
+  lab groups and adapted the content for online platforms such as
+  R-Ladies webinars. Participant feedback based on online surveys were
+  positive and have guided continuous improvements to the material. The
+  workshop materials are now also used independently by individuals
+  seeking to build expertise in working with ESM data in R.</p>
+</sec>
+<sec id="future-directions">
+  <title>Future directions</title>
+  <p>Moving forward, we aim to expand the reach of this workshop by (i)
+  translating materials into additional languages, (ii) incorporating
+  more climate variables and modeling scenarios, (iii) partnering with
+  ecological and climate modeling groups globally to broaden access and
+  training opportunities, and (iv) exploring the application of ESMs in
+  marine ecology, such as through species distribution models, using
+  guided examples. We hope that the materials herein can be
+  collaboratively updated and improved (via the associated
+  <ext-link ext-link-type="uri" xlink:href="https://github.com/JessicaBolin/esmRworkshop_notes">Github
+  repository</ext-link>) by the marine ecology community.</p>
+</sec>
+<sec id="how-the-workshop-came-to-be">
+  <title>How the workshop came to be</title>
+  <p>Jessica Bolin (Postdoctoral Scholar, University of California
+  Davis) initiated the workshop following a research stay in Monterey,
+  California in collaboration with the UCSC and NOAA Ecosystem group.
+  There, in collaboration with Mercedes Pozo Buil (Associate Project
+  Scientist, University of California Santa Cruz), Mikaela Provost
+  (Assistant Professor, University of California Davis) and Nerea
+  Lezama-Ochoa (Project Scientist, University of California Santa Cruz),
+  conversations highlighted the steep learning curve marine ecologists
+  face when attempting to work with ESM data. These discussions
+  catalyzed the design of our dedicated workshop aimed at closing this
+  skills gap. With financial support from the UC Davis Coastal and
+  Marine Science Institute, we collaboratively developed the pilot
+  workshop and delivered it in June 2025 at Bodega Marine Laboratory,
+  California.</p>
+</sec>
+<sec id="acknowledgements">
+  <title>Acknowledgements</title>
+  <p>We thank the Coastal and Marine Science Institute (CMSI) of the
+  University of California, Davis for awarding funding to deliver the
+  pilot workshop via their internal grant scheme, in addition to Bodega
+  Marine Laboratory for providing space and facilities. We also thank
+  Barb Muhling, Alice Pidd and Mary Fisher for reviewing workshop
+  code.</p>
+</sec>
+</body>
+<back>
+<ref-list>
+  <title></title>
+  <ref id="ref-AschU003A2016">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Asch</surname><given-names>R.</given-names></name>
+        <name><surname>Pilcher</surname><given-names>D.</given-names></name>
+        <name><surname>Rivero-Calle</surname><given-names>S.</given-names></name>
+        <name><surname>Holding</surname><given-names>J.</given-names></name>
+      </person-group>
+      <article-title>Demystifying Models: Answers to Ten Common Questions That Ecologists Have About Earth System Models</article-title>
+      <source>Limnology and Oceanography Bulletin</source>
+      <year iso-8601-date="2016">2016</year>
+      <volume>25</volume>
+      <pub-id pub-id-type="doi">10.1002/lob.10113</pub-id>
+    </element-citation>
+  </ref>
+  <ref id="ref-IrvingU003A2019">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Irving</surname><given-names>D.</given-names></name>
+      </person-group>
+      <article-title>Python for Atmosphere and Ocean Scientists</article-title>
+      <source>Journal of Open Source Education</source>
+      <year iso-8601-date="2019">2019</year>
+      <pub-id pub-id-type="doi">10.21105/jose.00037</pub-id>
+    </element-citation>
+  </ref>
+  <ref id="ref-LaiU003A2019">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Lai</surname><given-names>J.</given-names></name>
+        <name><surname>Lortie</surname><given-names>C.</given-names></name>
+        <name><surname>Muenchen</surname><given-names>R.</given-names></name>
+        <name><surname>Yang</surname><given-names>J.</given-names></name>
+        <name><surname>Ma</surname><given-names>K.</given-names></name>
+      </person-group>
+      <article-title>Evaluating the popularity of R in ecology</article-title>
+      <source>Ecosphere</source>
+      <year iso-8601-date="2019">2019</year>
+      <volume>10</volume>
+      <pub-id pub-id-type="doi">10.1002/ecs2.2567</pub-id>
+    </element-citation>
+  </ref>
+  <ref id="ref-SchoemanU003A2023">
+    <element-citation publication-type="article-journal">
+      <person-group person-group-type="author">
+        <name><surname>Schoeman</surname><given-names>D.</given-names></name>
+        <name><surname>Gupta</surname><given-names>A.</given-names></name>
+        <name><surname>Harrison</surname><given-names>C.</given-names></name>
+        <name><surname>Everett</surname><given-names>J.</given-names></name>
+        <name><surname>Brito-Morales</surname><given-names>I.</given-names></name>
+        <name><surname>Hannah</surname><given-names>L.</given-names></name>
+        <name><surname>Bopp</surname><given-names>L.</given-names></name>
+        <name><surname>Roehrdanz</surname><given-names>P.</given-names></name>
+        <name><surname>Richardson</surname><given-names>A.</given-names></name>
+      </person-group>
+      <article-title>Demystifying Global Climate Models for Use in the Life Sciences</article-title>
+      <source>Trends in Ecology and Evolution</source>
+      <year iso-8601-date="2023">2023</year>
+      <volume>38</volume>
+      <pub-id pub-id-type="doi">10.1016/j.tree.2023.04.005</pub-id>
+    </element-citation>
+  </ref>
+</ref-list>
+</back>
+</article>
